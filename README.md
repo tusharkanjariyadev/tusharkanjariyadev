@@ -13,10 +13,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [The 5 Tricks That Make Apps Addictive](https://medium.muz.li/the-5-tricks-that-make-apps-addictive-e4c2f8d294ad?source=rss-4a24e4e7e0fa------2)
 - [Are You Trusting AI Skills Just Because of GitHub Stars?](https://medium.com/@TusharKanjariya/are-you-trusting-ai-skills-just-because-of-github-stars-de0d1f6f0029?source=rss-4a24e4e7e0fa------2)
 - [I Stopped Typing Full SSH Commands](https://medium.com/@TusharKanjariya/i-stopped-typing-full-ssh-commands-0da4fdcc9020?source=rss-4a24e4e7e0fa------2)
 - [I Tested Ponytail Myself Before Trusting It](https://medium.com/@TusharKanjariya/i-tested-ponytail-myself-before-trusting-it-4cb160eb7117?source=rss-4a24e4e7e0fa------2)
-- [AI Is Taking Jobs. I Found 19 It Created.](https://medium.com/@TusharKanjariya/ai-is-taking-jobs-i-found-19-it-created-550ff6ec7caf?source=rss-4a24e4e7e0fa------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
