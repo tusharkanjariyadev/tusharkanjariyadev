@@ -13,10 +13,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [I Checked What Websites Can See About Me](https://medium.com/@TusharKanjariya/i-checked-what-websites-can-see-about-me-afcc87081052?source=rss-4a24e4e7e0fa------2)
 - [My localhost Had Real HTTPS. My Phone Didn’t Care.](https://medium.com/beyond-localhost/my-localhost-had-real-https-my-phone-didnt-care-75aa1c71f508?source=rss-4a24e4e7e0fa------2)
 - [I Moved My Secrets Out of .env, but My Terminal Kept Them](https://medium.com/@TusharKanjariya/i-moved-my-secrets-out-of-env-but-my-terminal-kept-them-f722032a849c?source=rss-4a24e4e7e0fa------2)
 - [I Logged Out. The Other Tab Didn’t.](https://medium.com/@TusharKanjariya/i-logged-out-the-other-tab-didnt-5d5b6d94dc9a?source=rss-4a24e4e7e0fa------2)
-- [The 5 Tricks That Make Apps Addictive](https://medium.muz.li/the-5-tricks-that-make-apps-addictive-e4c2f8d294ad?source=rss-4a24e4e7e0fa------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
