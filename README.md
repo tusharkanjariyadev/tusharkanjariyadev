@@ -13,10 +13,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Browsers Just Took Five More Jobs From JavaScript](https://medium.com/@TusharKanjariya/browsers-just-took-five-more-jobs-from-javascript-59e2470d0c84?source=rss-4a24e4e7e0fa------2)
 - [I Opened a PR on Myself to See What GitHub Keeps](https://medium.com/@TusharKanjariya/i-opened-a-pr-on-myself-to-see-what-github-keeps-e4ff16d9c09d?source=rss-4a24e4e7e0fa------2)
 - [I Checked What Websites Can See About Me](https://medium.com/@TusharKanjariya/i-checked-what-websites-can-see-about-me-afcc87081052?source=rss-4a24e4e7e0fa------2)
 - [My localhost Had Real HTTPS. My Phone Didn’t Care.](https://medium.com/beyond-localhost/my-localhost-had-real-https-my-phone-didnt-care-75aa1c71f508?source=rss-4a24e4e7e0fa------2)
-- [I Moved My Secrets Out of .env, but My Terminal Kept Them](https://medium.com/@TusharKanjariya/i-moved-my-secrets-out-of-env-but-my-terminal-kept-them-f722032a849c?source=rss-4a24e4e7e0fa------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
