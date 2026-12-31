@@ -13,10 +13,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [I Got CSS random&lpar;&rpar; Wrong on the First Try](https://medium.com/@TusharKanjariya/i-got-css-random-wrong-on-the-first-try-d89a7d39f439?source=rss-4a24e4e7e0fa------2)
 - [I Used git stash Wrong for Years](https://medium.com/@TusharKanjariya/i-used-git-stash-wrong-for-years-3e3fd19a0b86?source=rss-4a24e4e7e0fa------2)
 - [I Wrote 170 Posts in 2026. Only 8 Changed How I Work.](https://medium.com/@TusharKanjariya/i-wrote-170-posts-in-2026-only-8-changed-how-i-work-e27989f46a40?source=rss-4a24e4e7e0fa------2)
 - [I Hosted My Own LLM for Free](https://medium.com/@TusharKanjariya/i-hosted-my-own-llm-for-free-19ddbc1dffc3?source=rss-4a24e4e7e0fa------2)
-- [“Port Already in Use” Error? There’s a Reason.](https://medium.com/@TusharKanjariya/port-already-in-use-error-theres-a-reason-b66d9cb27f83?source=rss-4a24e4e7e0fa------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
